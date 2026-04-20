@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600605400278",
+    "project_id": "e-serbisyo-e0621",
+    "storage_bucket": "e-serbisyo-e0621.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600605400278:android:e36eb62427ebfcf362fd77",
+        "android_client_info": {
+          "package_name": "com.mobile.e_serbisyo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNb-7OMvMTVQKgGCJ3cXXJZfufCHaeSqw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
